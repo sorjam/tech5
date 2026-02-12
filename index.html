@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ویژن‌تک | روایت استایل</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        serif: ['Georgia', 'Times New Roman', 'serif'], // Fallback for serif feel
+                    },
+                    colors: {
+                        'paper': '#f3f2ed', // Warm off-white (editorial feel)
+                        'ink': '#1a1918',
+                        'olive': '#5c5f48',
+                        'clay': '#a88b7d'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f3f2ed;
+            color: #1a1918;
+        }
+        .font-serif-display {
+            font-family: 'Times New Roman', serif; /* Or a custom Persian Serif like Noto Naskh */
+            font-weight: bold;
+        }
+        /* Hide Scrollbar but keep functionality */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .sticky-element {
+            position: sticky;
+            top: 2rem;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-olive selection:text-white">
+
+    <!-- 1. Floating Minimal Header -->
+    <nav class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center mix-blend-multiply bg-paper/80 backdrop-blur-sm">
+        <div class="text-xl font-bold tracking-widest border-b-2 border-ink pb-1">VISION.CO</div>
+        
+        <div class="hidden md:flex gap-8 text-sm font-medium tracking-wide">
+            <a href="#" class="hover:text-olive transition relative group">
+                عینک‌ها
+                <span class="absolute -bottom-1 right-0 w-0 h-px bg-olive transition-all group-hover:w-full"></span>
+            </a>
+            <a href="#" class="hover:text-olive transition relative group">
+                تکنولوژی
+                <span class="absolute -bottom-1 right-0 w-0 h-px bg-olive transition-all group-hover:w-full"></span>
+            </a>
+            <a href="#" class="hover:text-olive transition relative group">
+                کالکشن‌ها
+                <span class="absolute -bottom-1 right-0 w-0 h-px bg-olive transition-all group-hover:w-full"></span>
+            </a>
+            <a href="#" class="hover:text-olive transition relative group">
+                ژورنال
+                <span class="absolute -bottom-1 right-0 w-0 h-px bg-olive transition-all group-hover:w-full"></span>
+            </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <button class="text-sm border border-ink rounded-full px-4 py-1 hover:bg-ink hover:text-paper transition">ورود</button>
+            <span class="text-xs font-mono">(0)</span>
+        </div>
+    </nav>
+
+    <!-- 2. Hero: The Manifesto (Text + Image Composition) -->
+    <header class="pt-32 pb-20 px-6 min-h-screen flex flex-col justify-center">
+        <div class="max-w-[1400px] mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <!-- Text Side -->
+            <div class="lg:col-span-5 order-2 lg:order-1 relative z-10">
+                <span class="text-olive text-xs font-mono mb-4 block tracking-widest uppercase">Volume 01 — Spring 2024</span>
+                <h1 class="text-5xl md:text-7xl leading-[1.1] mb-8 font-serif-display">
+                    وقتی <span class="italic font-light text-clay">وضوح</span><br>
+                    صدا می‌شود.
+                </h1>
+                <p class="text-lg text-gray-600 leading-relaxed mb-10 max-w-md text-justify">
+                    ما مرزهای سنتی بین اکسسوری‌های پوشیدنی و گجت‌های هوشمند را حذف کرده‌ایم. مجموعه‌ای انتخاب شده برای کسانی که کیفیت را در جزئیات می‌بینند.
+                </p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="bg-ink text-paper px-8 py-3 rounded-sm hover:bg-olive transition duration-300">خرید کالکشن جدید</a>
+                    <a href="#" class="text-sm underline underline-offset-4 decoration-clay hover:text-clay transition">تماشای فیلم کوتاه</a>
+                </div>
+            </div>
+
+            <!-- Image Composition Side -->
+            <div class="lg:col-span-7 order-1 lg:order-2 relative h-[50vh] lg:h-[80vh]">
+                <!-- Main Image -->
+                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=1000&auto=format&fit=crop" 
+                     class="w-[85%] h-full object-cover absolute top-0 left-0 rounded-sm shadow-2xl z-0 grayscale hover:grayscale-0 transition duration-1000 ease-in-out">
+                
+                <!-- Floating Overlay Image -->
+                <div class="absolute bottom-10 right-0 lg:-right-10 w-[40%] h-[40%] overflow-hidden rounded-sm shadow-xl z-10 border-4 border-paper">
+                    <img src="https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?q=80&w=600&auto=format&fit=crop" 
+                         class="w-full h-full object-cover hover:scale-110 transition duration-700">
+                </div>
+
+                <!-- Abstract Decoration -->
+                <div class="absolute top-10 right-20 w-32 h-32 border border-olive/30 rounded-full flex items-center justify-center animate-spin-slow">
+                    <div class="w-2 h-2 bg-olive rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Marquee (Scrolling Text) -->
+    <div class="border-y border-ink/10 py-4 overflow-hidden bg-white/50">
+        <div class="whitespace-nowrap animate-marquee flex gap-12 font-serif-display text-2xl text-gray-400 italic">
+            <span>Vision & Sound</span>
+            <span>★</span>
+            <span>Premium Materials</span>
+            <span>★</span>
+            <span>Smart Life</span>
+            <span>★</span>
+            <span>Timeless Design</span>
+            <span>★</span>
+            <span>Vision & Sound</span>
+            <span>★</span>
+            <span>Premium Materials</span>
+        </div>
+    </div>
+
+    <!-- 4. Sticky Product Showcase (The Storyteller) -->
+    <!-- This is the highlight: Left side sticky description, Right side scrolling images -->
+    <section class="py-24 px-6 border-b border-ink/10">
+        <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+            
+            <!-- Left: Sticky Content -->
+            <div class="hidden lg:block">
+                <div class="sticky-element pr-10">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="w-8 h-px bg-ink"></span>
+                        <span class="text-xs font-bold uppercase tracking-widest">انتخاب سردبیر</span>
+                    </div>
+                    <h2 class="text-4xl font-serif-display mb-6">هارمونی آنالوگ و دیجیتال</h2>
+                    <p class="text-gray-600 leading-loose text-justify mb-8">
+                        در این مجموعه، ما عینک‌های دست‌ساز ایتالیایی را در کنار پیشرفته‌ترین تکنولوژی‌های صوتی ژاپن قرار داده‌ایم. این یک ست ساده نیست؛ این یک سبک زندگی است برای کسانی که در حرکت‌اند اما می‌خواهند متصل بمانند.
+                    </p>
+                    
+                    <ul class="space-y-6 mb-10 border-l border-gray-300 pl-6">
+                        <li>
+                            <h4 class="font-bold text-lg">اپتیک شفاف</h4>
+                            <p class="text-sm text-gray-500 mt-1">لنزهای زایس با فیلتر UV400 و پوشش ضد خش.</p>
+                        </li>
+                        <li>
+                            <h4 class="font-bold text-lg">آکوستیک عمیق</h4>
+                            <p class="text-sm text-gray-500 mt-1">درایورهای ۴۰ میلی‌متری با پاسخ فرکانسی گسترده.</p>
+                        </li>
+                    </ul>
+
+                    <a href="#" class="inline-block border-b border-ink pb-1 hover:text-olive hover:border-olive transition">مشاهده تمام جزئیات</a>
+                </div>
+            </div>
+
+            <!-- Right: Scrollable Gallery -->
+            <div class="space-y-12">
+                <!-- Product 1 -->
+                <div class="group cursor-pointer">
+                    <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition duration-500 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?q=80&w=800&auto=format&fit=crop" class="w-full h-auto object-cover mb-6 mix-blend-multiply">
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h3 class="text-2xl font-serif-display">فریم طبی کلاسیک</h3>
+                                <p class="text-sm text-gray-500">کالکشن وینتج</p>
+                            </div>
+                            <span class="text-lg font-mono">۴.۵۰۰.۰۰۰</span>
+                        </div>
+                        <div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <button class="bg-white text-ink px-6 py-2 shadow-lg translate-y-4 group-hover:translate-y-0 transition duration-500">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="group cursor-pointer">
+                    <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition duration-500 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=800&auto=format&fit=crop" class="w-full h-auto object-cover mb-6 mix-blend-multiply">
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h3 class="text-2xl font-serif-display">هدفون استودیویی</h3>
+                                <p class="text-sm text-gray-500">سری مستر</p>
+                            </div>
+                            <span class="text-lg font-mono">۱۲.۸۰۰.۰۰۰</span>
+                        </div>
+                         <div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <button class="bg-white text-ink px-6 py-2 shadow-lg translate-y-4 group-hover:translate-y-0 transition duration-500">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="group cursor-pointer">
+                    <div class="bg-white p-8 rounded-sm shadow-sm hover:shadow-xl transition duration-500 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1598331668826-20cecc596b86?q=80&w=800&auto=format&fit=crop" class="w-full h-auto object-cover mb-6 mix-blend-multiply">
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h3 class="text-2xl font-serif-display">پاوربانک مینیمال</h3>
+                                <p class="text-sm text-gray-500">ظرفیت بالا</p>
+                            </div>
+                            <span class="text-lg font-mono">۲.۱۰۰.۰۰۰</span>
+                        </div>
+                         <div class="absolute inset-0 bg-black/5 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                            <button class="bg-white text-ink px-6 py-2 shadow-lg translate-y-4 group-hover:translate-y-0 transition duration-500">افزودن به سبد</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Mobile Sticky Content Placeholder -->
+             <div class="lg:hidden mt-8">
+                <h2 class="text-3xl font-serif-display mb-4">هارمونی آنالوگ و دیجیتال</h2>
+                <p class="text-gray-600 leading-relaxed text-justify">
+                    در این مجموعه، ما عینک‌های دست‌ساز ایتالیایی را در کنار پیشرفته‌ترین تکنولوژی‌های صوتی ژاپن قرار داده‌ایم.
+                </p>
+                <a href="#" class="inline-block mt-4 border-b border-ink pb-1 font-bold">خرید این مجموعه</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Categories Masonry (Broken Grid) -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-[1400px] mx-auto">
+            <h2 class="text-center text-3xl font-serif-display mb-16 italic">دسته بندی های منتخب</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 auto-rows-[300px]">
+                
+                <!-- Tall Item -->
+                <a href="#" class="md:row-span-2 relative group overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-105 group-hover:grayscale">
+                    <div class="absolute inset-0 flex items-center justify-center bg-white/0 group-hover:bg-white/20 transition duration-300">
+                        <span class="bg-paper text-ink px-6 py-3 font-bold shadow-lg opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition duration-300">فشن و استایل</span>
+                    </div>
+                </a>
+
+                <!-- Standard Item -->
+                <a href="#" class="relative group overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                     <div class="absolute bottom-6 right-6">
+                        <h3 class="text-white text-2xl font-bold drop-shadow-md">ساعت هوشمند</h3>
+                    </div>
+                </a>
+
+                <!-- Standard Item -->
+                <a href="#" class="relative group overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1625591348682-1662c5b36952?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                     <div class="absolute bottom-6 right-6">
+                        <h3 class="text-ink text-2xl font-bold">عینک طبی</h3>
+                    </div>
+                </a>
+
+                <!-- Wide Item -->
+                <a href="#" class="md:col-span-2 relative group overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?q=80&w=1200&auto=format&fit=crop" class="w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    <div class="absolute top-6 right-6 max-w-xs">
+                        <h3 class="text-white text-3xl font-serif-display drop-shadow-md mb-2">اکسسوری‌های دیجیتال</h3>
+                        <p class="text-white/80 text-sm drop-shadow">شارژر، بند ساعت و کیف‌های محافظ</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Editorial Blog / Journal -->
+    <section class="py-24 px-6">
+        <div class="max-w-[1400px] mx-auto flex flex-col md:flex-row gap-12 items-start">
+            <div class="md:w-1/3 sticky-element">
+                <h2 class="text-4xl font-serif-display mb-6">مجله ویژن.</h2>
+                <p class="text-gray-600 mb-8 leading-relaxed">
+                    ما فقط فروشنده نیستیم. ما درباره تکنولوژی تحقیق می‌کنیم و ترندهای فشن را دنبال می‌کنیم تا بهترین راهنما را برای شما بنویسیم.
+                </p>
+                <a href="#" class="bg-transparent border border-ink text-ink px-8 py-3 hover:bg-ink hover:text-paper transition">ورود به آرشیو</a>
+            </div>
+
+            <div class="md:w-2/3 grid grid-cols-1 gap-12">
+                <article class="flex flex-col md:flex-row gap-6 group cursor-pointer">
+                    <div class="md:w-1/2 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?q=80&w=600&auto=format&fit=crop" class="w-full h-64 object-cover transition duration-700 group-hover:scale-105 grayscale group-hover:grayscale-0">
+                    </div>
+                    <div class="md:w-1/2 flex flex-col justify-center">
+                        <span class="text-xs text-clay font-bold uppercase mb-2">راهنمای خرید</span>
+                        <h3 class="text-2xl font-serif-display mb-3 group-hover:text-olive transition">چرا فریم‌های کائوچویی دوباره مد شده‌اند؟</h3>
+                        <p class="text-gray-500 line-clamp-2 leading-relaxed">بررسی تاریخچه فریم‌های استات و مزایای آن‌ها نسبت به فلز در استفاده طولانی مدت.</p>
+                        <span class="text-sm mt-4 underline decoration-gray-300 underline-offset-4">خواندن مطلب</span>
+                    </div>
+                </article>
+
+                <article class="flex flex-col md:flex-row gap-6 group cursor-pointer">
+                    <div class="md:w-1/2 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?q=80&w=600&auto=format&fit=crop" class="w-full h-64 object-cover transition duration-700 group-hover:scale-105 grayscale group-hover:grayscale-0">
+                    </div>
+                    <div class="md:w-1/2 flex flex-col justify-center">
+                        <span class="text-xs text-clay font-bold uppercase mb-2">تکنولوژی</span>
+                        <h3 class="text-2xl font-serif-display mb-3 group-hover:text-olive transition">نویز کنسلینگ: جادو یا علم؟</h3>
+                        <p class="text-gray-500 line-clamp-2 leading-relaxed">چطور یک هدفون می‌تواند صدای محیط را حذف کند و آیا این تکنولوژی به گوش آسیب می‌زند؟</p>
+                        <span class="text-sm mt-4 underline decoration-gray-300 underline-offset-4">خواندن مطلب</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Minimalist Footer -->
+    <footer class="bg-ink text-paper py-20 px-6">
+        <div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="md:col-span-2">
+                <h2 class="text-3xl font-serif-display mb-6">VISION.CO</h2>
+                <p class="text-gray-400 max-w-sm leading-loose">
+                    تهران، خیابان ولیعصر، بالاتر از پارک ساعی.<br>
+                    ما یک استودیوی طراحی هستیم که بهترین گجت‌ها را گلچین می‌کنیم.
+                </p>
+                <div class="mt-8 flex gap-4">
+                    <a href="#" class="hover:text-olive transition">Instagram</a>
+                    <a href="#" class="hover:text-olive transition">Twitter</a>
+                    <a href="#" class="hover:text-olive transition">Telegram</a>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest mb-6 text-gray-500">Shop</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-olive transition">New Arrivals</a></li>
+                    <li><a href="#" class="hover:text-olive transition">Eyewear</a></li>
+                    <li><a href="#" class="hover:text-olive transition">Audio</a></li>
+                    <li><a href="#" class="hover:text-olive transition">Accessories</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-bold uppercase tracking-widest mb-6 text-gray-500">Info</h4>
+                <ul class="space-y-4 text-sm">
+                    <li><a href="#" class="hover:text-olive transition">About Us</a></li>
+                    <li><a href="#" class="hover:text-olive transition">Contact</a></li>
+                    <li><a href="#" class="hover:text-olive transition">Shipping & Returns</a></li>
+                    <li><a href="#" class="hover:text-olive transition">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-[1400px] mx-auto mt-20 pt-8 border-t border-white/10 flex justify-between text-xs text-gray-500 font-mono">
+            <p>© 2024 VISION CO. All rights reserved.</p>
+            <p>Designed by You.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
